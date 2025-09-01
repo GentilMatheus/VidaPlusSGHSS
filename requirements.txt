@@ -1,0 +1,6 @@
+#pasta do ambiente virtual
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-JWT-Extended
+python-dotenv
